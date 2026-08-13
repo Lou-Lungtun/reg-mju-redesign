@@ -1,0 +1,629 @@
+/* ========================================
+   ตั้งค่าพื้นฐาน
+   ======================================== */
+
+body {
+    /* ลบ margin เริ่มต้นของ Browser */
+    margin: 0;
+
+    /* ใช้ฟอนต์เดียวกับหน้าอื่น */
+    font-family: "Nunito", sans-serif;
+
+    /* สีพื้นหลังเทาอมเขียวอ่อน */
+    background-color: #f4f7f5;
+
+    /* สีข้อความหลัก */
+    color: #1f2d25;
+}
+
+
+/* ทำให้ Input / Button ใช้ฟอนต์เดียวกับเว็บ */
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* ========================================
+   Header
+   ======================================== */
+
+.top-bar {
+    /* Header เรียงเป็นแนวนอน */
+    display: flex;
+
+    /* จัดให้อยู่ตรงกลางแนวตั้ง */
+    align-items: center;
+
+    /* เว้นระยะด้านใน */
+    padding: 16px 20px;
+
+    /* พื้นหลังสีขาว */
+    background-color: white;
+
+    /* เส้นแบ่งบาง ๆ */
+    border-bottom: 1px solid #e5e7eb;
+
+    /* ทำให้ Header ติดด้านบนเวลา Scroll */
+    position: sticky;
+
+    top: 0;
+
+    /* ให้อยู่เหนือ Content */
+    z-index: 100;
+}
+
+
+/* ปุ่มกลับเมนูหลัก */
+.back-link {
+    /* เอาเส้นใต้ Link ออก */
+    text-decoration: none;
+
+    /* สีเขียว */
+    color: #08783e;
+
+    /* ความหนา */
+    font-weight: 600;
+
+    /* ขนาดตัวอักษร */
+    font-size: 14px;
+}
+
+
+/* ชื่อหน้า */
+.top-bar h1 {
+    /* ขนาดหัวข้อ */
+    font-size: 18px;
+
+    /* เอา margin เริ่มต้นออก */
+    margin: 0;
+
+    /*
+       position absolute ใช้เพื่อให้ชื่อหน้า
+       อยู่กึ่งกลาง Header จริง ๆ
+    */
+    position: absolute;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+
+/* ========================================
+   Main
+   ======================================== */
+
+main {
+    /* เว้นระยะรอบ Content */
+    padding: 20px;
+
+    /* ป้องกัน Content กว้างเกินบน Desktop */
+    max-width: 1000px;
+
+    /* จัด Content ไว้กลางหน้าจอ */
+    margin: 0 auto;
+
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   Student Card
+   ======================================== */
+
+.student-card {
+    /* พื้นหลังสีขาว */
+    background-color: white;
+
+    /* มุมโค้ง */
+    border-radius: 16px;
+
+    /* Padding */
+    padding: 20px;
+
+    /* เงา */
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+
+    /* ใช้ Flexbox */
+    display: flex;
+
+    /* ให้ข้อมูลกับ GPAX อยู่คนละฝั่ง */
+    justify-content: space-between;
+
+    /* จัดกึ่งกลางแนวตั้ง */
+    align-items: center;
+
+    /* เว้นระยะ */
+    gap: 20px;
+
+    /* เว้นด้านล่าง */
+    margin-bottom: 24px;
+}
+
+
+/* ข้อความเล็กด้านบน */
+.small-title {
+    font-size: 13px;
+    color: #7a817d;
+}
+
+
+/* ชื่อนักศึกษา */
+.student-info h2 {
+    margin: 5px 0 2px;
+
+    font-size: 20px;
+
+    color: #1f3d2b;
+}
+
+
+/* รหัสนักศึกษา */
+.student-info p {
+    margin: 0;
+
+    color: #6b7280;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   GPAX
+   ======================================== */
+
+.gpax-box {
+    /* สีเขียวอ่อน */
+    background-color: #edf7f1;
+
+    /* มุมโค้ง */
+    border-radius: 14px;
+
+    /* Padding */
+    padding: 14px 18px;
+
+    /* จัดข้อความกลาง */
+    text-align: center;
+
+    /* ไม่ให้เล็กเกินไป */
+    min-width: 90px;
+}
+
+
+/* GPAX ตัวเล็ก */
+.gpax-box span {
+    display: block;
+
+    font-size: 12px;
+
+    color: #4d6256;
+}
+
+
+/* ตัวเลข GPAX */
+.gpax-box strong {
+    display: block;
+
+    /* ทำให้ GPAX เด่น */
+    font-size: 28px;
+
+    color: #08783e;
+
+    line-height: 1.2;
+}
+
+
+/* หน่วยกิตสะสม */
+.gpax-box p {
+    margin: 4px 0 0;
+
+    font-size: 11px;
+
+    color: #6b7280;
+}
+
+
+/* ========================================
+   Card ของแต่ละภาคเรียน
+   ======================================== */
+
+.semester-card {
+    background-color: white;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+
+    margin-bottom: 24px;
+}
+
+
+/* ========================================
+   Header ของภาคเรียน
+   ======================================== */
+
+.semester-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 18px;
+
+    /* สีเขียวอ่อน */
+    background-color: #edf7f1;
+
+    border-bottom: 1px solid #dde9e1;
+}
+
+
+/* คำว่า ภาคการศึกษา */
+.semester-header span {
+    font-size: 12px;
+
+    color: #647067;
+}
+
+
+/* 1 / 2568 */
+.semester-header h2 {
+    margin: 2px 0 0;
+
+    font-size: 20px;
+
+    color: #1f3d2b;
+}
+
+
+/* GPA ขวามือ */
+.semester-gpa {
+    text-align: right;
+}
+
+
+/* ตัวเลข GPA */
+.semester-gpa strong {
+    display: block;
+
+    font-size: 22px;
+
+    color: #08783e;
+}
+
+
+/* ========================================
+   หัวตาราง
+   ======================================== */
+
+.course-header {
+    /* แบ่งเป็น 3 คอลัมน์ */
+    display: grid;
+
+    /* ชื่อวิชาใช้พื้นที่เยอะที่สุด */
+    grid-template-columns: 1fr 70px 55px;
+
+    padding: 10px 18px;
+
+    /* พื้นหลังเทาอ่อน */
+    background-color: #f8faf9;
+
+    color: #7a817d;
+
+    font-size: 12px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+/* จัดหัวข้อหน่วยกิตและเกรดตรงกลาง */
+.course-header span:nth-child(2),
+.course-header span:nth-child(3) {
+    text-align: center;
+}
+
+
+/* ========================================
+   รายวิชาแต่ละแถว
+   ======================================== */
+
+.course-row {
+    display: grid;
+
+    /* ใช้โครงเดียวกับ Header */
+    grid-template-columns: 1fr 70px 55px;
+
+    align-items: center;
+
+    padding: 14px 18px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    gap: 5px;
+}
+
+
+/* Effect ตอนชี้ */
+.course-row:hover {
+    background-color: #fafcfb;
+}
+
+
+/* ชื่อวิชา */
+.course-name {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+/* รหัสวิชา */
+.course-code {
+    font-size: 12px;
+
+    color: #08783e;
+}
+
+
+/* ชื่อรายวิชา */
+.course-name strong {
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #28342d;
+}
+
+
+/* หน่วยกิต */
+.credit {
+    text-align: center;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   Grade
+   ======================================== */
+
+.grade {
+    /*
+       ทำให้ตัวเกรดเป็นวงกลม/แคปซูลเล็ก ๆ
+    */
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    justify-self: center;
+
+    min-width: 34px;
+
+    height: 30px;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+
+    font-size: 14px;
+}
+
+
+/* A */
+.grade-a {
+    color: #08783e;
+
+    background-color: #e6f4eb;
+}
+
+
+/* B / B+ */
+.grade-b {
+    color: #8a6500;
+
+    background-color: #fff6d8;
+}
+
+
+/* C */
+.grade-c {
+    color: #b44232;
+
+    background-color: #fdeceb;
+}
+
+
+/* ========================================
+   สรุปภาคเรียน
+   ======================================== */
+
+.semester-summary {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 10px;
+
+    padding: 16px 18px;
+
+    background-color: #fafcfb;
+}
+
+
+/* แต่ละช่องสรุป */
+.semester-summary div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+/* หัวข้อ */
+.semester-summary span {
+    font-size: 12px;
+
+    color: #7a817d;
+}
+
+
+/* ค่า */
+.semester-summary strong {
+    font-size: 14px;
+
+    color: #1f3d2b;
+}
+
+
+/* ========================================
+   หมายเหตุ
+   ======================================== */
+
+.note-card {
+    background-color: white;
+
+    border-radius: 14px;
+
+    padding: 18px;
+
+    margin-bottom: 30px;
+
+    border-left: 4px solid #08783e;
+}
+
+
+.note-card h3 {
+    margin: 0 0 6px;
+
+    color: #1f3d2b;
+
+    font-size: 16px;
+}
+
+
+.note-card p {
+    margin: 0;
+
+    font-size: 13px;
+
+    color: #6b7280;
+
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   MOBILE
+   หน้าจอไม่เกิน 480px
+   ======================================== */
+
+@media (max-width: 480px) {
+
+    main {
+        padding: 16px;
+    }
+
+
+    /* Student Card บนมือถือ
+       ให้เรียงบน-ล่าง */
+    .student-card {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    /* GPAX กว้างเต็ม */
+    .gpax-box {
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+
+
+    /*
+       บนมือถือไม่จำเป็นต้องแสดง
+       หัวตาราง เพราะพื้นที่ค่อนข้างแคบ
+    */
+    .course-header {
+        display: none;
+    }
+
+
+    /*
+       เปลี่ยนรายวิชาเป็น Card/Row
+       ที่เหมาะกับมือถือ
+    */
+    .course-row {
+        grid-template-columns: 1fr auto;
+
+        padding: 16px;
+    }
+
+
+    /* หน่วยกิตย้ายมาใต้ชื่อวิชา */
+    .credit {
+        grid-column: 1;
+
+        text-align: left;
+
+        color: #6b7280;
+
+        font-size: 12px;
+    }
+
+
+    /* เกรดอยู่ด้านขวา */
+    .grade {
+        grid-column: 2;
+
+        grid-row: 1 / span 2;
+    }
+
+
+    /* สรุปภาคเรียนยังเป็น 2 ช่อง */
+    .semester-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ========================================
+   TABLET
+   481px - 1024px
+   ======================================== */
+
+@media (min-width: 481px) and (max-width: 1024px) {
+
+    main {
+        padding: 24px;
+    }
+
+
+    .student-card {
+        padding: 24px;
+    }
+
+
+    .semester-header {
+        padding: 20px 24px;
+    }
+
+
+    .course-row {
+        padding: 15px 24px;
+    }
+
+
+    .course-header {
+        padding: 11px 24px;
+    }
+}

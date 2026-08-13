@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Mende+Kikakui&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- รองรับภาษาไทย -->
+    <meta charset="UTF-8">
+
+    <!-- ทำให้รองรับ Mobile / Tablet -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>เมนูหลัก</title>
+
+    <!-- เชื่อมไฟล์ CSS -->
+    <link rel="stylesheet" href="css/Home.css">
+</head>
+
+<body>
+
+    <!-- ========================================
+         Header
+         ======================================== -->
+
+    <header class="top-bar">
+
+        <!-- Logo + ชื่อระบบ -->
+        <div class="brand">
+            <img src="img/MJU_LOGO.jpg" alt="MJU Logo">
+            <span>ระบบทะเบียนนักศึกษา</span>
+        </div>
+
+        <!-- ปุ่มด้านขวาของ Header -->
+        <div class="header-actions">
+
+            <!-- ไปหน้า Login -->
+            <a href="Login-reg.html" class="login-link">
+                เข้าสู่ระบบ
+            </a>
+
+            <!-- Hamburger Menu
+                 ตอนนี้เป็นเพียงปุ่มแสดงผล
+                 ยังไม่ได้ใส่ JavaScript -->
+            <button class="menu-button" type="button">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ========================================
+         เนื้อหาหลัก
+         ======================================== -->
+
+    <main>
+
+        <!-- ========================================
+             เมนูหลัก
+             ======================================== -->
+
+        <section class="main-menu">
+
+            <div class="section-heading">
+                <h1>เมนูหลัก</h1>
+                <p>เลือกบริการที่ต้องการใช้งาน</p>
+            </div>
+
+
+            <!-- กล่องครอบเมนูทั้งหมด -->
+            <div class="menu-grid">
+
+                <!-- เมนูรายวิชา -->
+                <a href="#" class="menu-card">
+                    <span class="menu-title">รายวิชา</span>
+                    <span class="no-data">
+                        ไม่มีข้อมูลในหน้านี้
+                    </span>
+                </a>
+
+
+                <!-- เมนูตารางเรียน -->
+                <a href="#" class="menu-card">
+                    <span class="menu-title">ตารางเรียน</span>
+                    <span class="no-data">
+                        ไม่มีข้อมูลในหน้านี้
+                    </span>
+                </a>
+
+
+                <!-- เมนูผลการศึกษา -->
+                <a href="grade.html" class="menu-card">
+                    <span class="menu-title">ผลการศึกษา</span>
+                </a>
+
+
+                <!-- เมนูปฏิทินการศึกษา -->
+                <a href="#" class="menu-card">
+                    <span class="menu-title">ปฏิทินการศึกษา</span>
+                    <span class="no-data">
+                        ไม่มีข้อมูลในหน้านี้
+                    </span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             ข่าวสารและประกาศ
+             ======================================== -->
+
+        <section class="news-section">
+
+            <div class="section-heading">
+                <h2>ข่าวสารและประกาศ</h2>
+                <p>ข่าวสารสำหรับนักศึกษา</p>
+            </div>
+
+
+            <!-- กล่องครอบข่าวทั้งหมด -->
+            <div class="news-grid">
+
+                <!-- ข่าวที่ 1 -->
+                <article class="news-card">
+
+                    <img src="img/take-a-test.jpg" alt="กำหนดการสอบกลางภาค">
+
+                    <div class="news-content">
+
+                        <span class="news-date">
+                            วันที่ประกาศ 24 กรกฎาคม 2569
+                        </span>
+
+                        <h3>กำหนดการสอบกลางภาค</h3>
+
+                        <p>
+                            ภาคเรียนที่ 1 ปีการศึกษา 2569
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ข่าวที่ 2 -->
+                <article class="news-card">
+
+                    <img src="img/term-fees.jpg" alt="ประกาศการชำระเงิน">
+
+                    <div class="news-content">
+
+                        <span class="news-date">
+                            วันที่ประกาศ 14 กรกฎาคม 2569
+                        </span>
+
+                        <h3>การชำระเงิน</h3>
+
+                        <p>
+                            ตรวจสอบรายละเอียดเกี่ยวกับการชำระค่าธรรมเนียมการศึกษา
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ข่าวที่ 3 -->
+                <article class="news-card">
+
+                    <img src="img/class.jpg" alt="ข้อมูลห้องเรียน">
+
+                    <div class="news-content">
+
+                        <span class="news-date">
+                            วันที่ประกาศ 1 กรกฎาคม 2569
+                        </span>
+
+                        <h3>ห้องเรียนอยู่ไหน</h3>
+
+                        <p>
+                            ตรวจสอบข้อมูลอาคารเรียนและห้องเรียน
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ข่าวที่ 4 -->
+                <article class="news-card">
+
+                    <img src="img/web.jpg" alt="ข้อมูลการเข้าใช้เว็บไซต์">
+
+                    <div class="news-content">
+
+                        <span class="news-date">
+                            วันที่ประกาศ 1 กรกฎาคม 2569
+                        </span>
+
+                        <h3>การเข้าใช้เว็บไซต์</h3>
+
+                        <p>
+                            คำแนะนำและข้อมูลสำหรับการใช้งานระบบทะเบียน
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

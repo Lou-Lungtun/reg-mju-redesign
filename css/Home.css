@@ -1,0 +1,608 @@
+/* ========================================
+   ตั้งค่าพื้นฐานของหน้าเว็บ
+   ======================================== */
+
+body {
+   /* ลบ margin เริ่มต้นของ Browser */
+   margin: 0;
+
+   /* ใช้ Nunito เป็นฟอนต์หลัก */
+   font-family: "Nunito", sans-serif;
+
+   /* พื้นหลังเทาอมเขียวอ่อน */
+   background-color: #f4f7f5;
+
+   /* สีข้อความหลัก */
+   color: #1f2d25;
+}
+
+
+/* ========================================
+   Header ด้านบน
+   ======================================== */
+
+.top-bar {
+   /* เรียงของภายในเป็นแนวนอน */
+   display: flex;
+
+   /* แยก Brand ไปซ้าย
+       และปุ่มต่าง ๆ ไปขวา */
+   justify-content: space-between;
+
+   /* จัดให้อยู่กลางแนวตั้ง */
+   align-items: center;
+
+   /* ระยะด้านใน Header */
+   padding: 14px 20px;
+
+   /* พื้นหลังสีขาว */
+   background-color: white;
+
+   /* เงาบาง ๆ ใต้ Header */
+   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+
+   /* ทำให้ Header ติดด้านบนเวลา Scroll */
+   position: sticky;
+
+   /* ติดขอบบนสุด */
+   top: 0;
+
+   /* ให้ Header อยู่เหนือ Card และข่าว */
+   z-index: 100;
+}
+
+
+/* ========================================
+   Logo + ชื่อระบบ
+   ======================================== */
+
+.brand {
+   /* ทำให้ Logo กับข้อความเรียงแนวนอน */
+   display: flex;
+
+   /* จัดกึ่งกลางแนวตั้ง */
+   align-items: center;
+
+   /* เว้นระยะระหว่าง Logo กับข้อความ */
+   gap: 10px;
+}
+
+
+.brand img {
+   /* ขนาด Logo */
+   width: 50px;
+
+   /* รักษาสัดส่วนรูป */
+   height: auto;
+
+   /* ป้องกันรูปยืด */
+   display: block;
+}
+
+
+.brand span {
+   /* ขนาดชื่อระบบ */
+   font-size: 16px;
+
+   /* กึ่งหนา */
+   font-weight: 600;
+
+   /* สีเขียวเข้ม */
+   color: #1f3d2b;
+}
+
+
+/* ========================================
+   กลุ่มปุ่มด้านขวาของ Header
+   ======================================== */
+
+.header-actions {
+   /* ปุ่มเรียงแนวนอน */
+   display: flex;
+
+   /* จัดกลางแนวตั้ง */
+   align-items: center;
+
+   /* ระยะระหว่างปุ่ม */
+   gap: 12px;
+}
+
+
+/* ========================================
+   ปุ่ม Login
+   ======================================== */
+
+.login-link {
+   /* เอาเส้นใต้ลิงก์ออก */
+   text-decoration: none;
+
+   /* สีข้อความ */
+   color: #08783e;
+
+   /* กึ่งหนา */
+   font-weight: 600;
+
+   /* ขนาดข้อความ */
+   font-size: 14px;
+
+   /* พื้นที่ภายใน */
+   padding: 8px 12px;
+
+   /* เส้นขอบสีเขียว */
+   border: 1px solid #08783e;
+
+   /* มุมโค้ง */
+   border-radius: 8px;
+
+   /* Animation ตอน Hover */
+   transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+}
+
+
+/* ตอนเอาเมาส์ชี้ Login */
+.login-link:hover {
+   /* เปลี่ยนพื้นหลังเป็นสีเขียว */
+   background-color: #08783e;
+
+   /* เปลี่ยนข้อความเป็นสีขาว */
+   color: white;
+}
+
+
+/* ========================================
+   Hamburger Menu
+   ======================================== */
+
+.menu-button {
+   /* เอาพื้นหลังปุ่มออก */
+   background: none;
+
+   /* เอาเส้นขอบออก */
+   border: none;
+
+   /* ขนาดสัญลักษณ์ */
+   font-size: 26px;
+
+   /* สีเขียว */
+   color: #08783e;
+
+   /* เมาส์เป็นรูปมือ */
+   cursor: pointer;
+
+   /* ใช้ฟอนต์จาก body */
+   font-family: inherit;
+}
+
+
+/* ========================================
+   Main
+   ======================================== */
+
+main {
+   /* ระยะรอบเนื้อหา */
+   padding: 20px;
+
+   /* ไม่ให้เนื้อหากว้างเกินไปบนจอใหญ่ */
+   max-width: 1200px;
+
+   /* จัดเนื้อหาอยู่กลางหน้าจอ */
+   margin: 0 auto;
+
+   /* รวม padding ในการคำนวณขนาด */
+   box-sizing: border-box;
+}
+
+
+/* ========================================
+   หัวข้อของแต่ละ Section
+   ======================================== */
+
+.section-heading {
+   /* เว้นระยะใต้หัวข้อ */
+   margin-bottom: 20px;
+}
+
+
+.section-heading h1,
+.section-heading h2 {
+   /* เอา margin เริ่มต้นออก */
+   margin: 0;
+
+   /* สีเขียวเข้ม */
+   color: #1f3d2b;
+}
+
+
+.section-heading h1 {
+   /* ขนาดหัวข้อเมนูหลัก */
+   font-size: 24px;
+}
+
+
+.section-heading h2 {
+   /* ขนาดหัวข้อข่าว */
+   font-size: 22px;
+}
+
+
+.section-heading p {
+   /* เว้นด้านบนเล็กน้อย */
+   margin: 4px 0 0;
+
+   /* สีเทา */
+   color: #6b7280;
+
+   /* ขนาดข้อความ */
+   font-size: 14px;
+}
+
+
+/* ========================================
+   Grid เมนูหลัก
+   ======================================== */
+
+.menu-grid {
+   /* ใช้ CSS Grid */
+   display: grid;
+
+   /* มือถือแสดง 2 คอลัมน์ */
+   grid-template-columns: repeat(2, 1fr);
+
+   /* ระยะระหว่าง Card */
+   gap: 16px;
+}
+
+
+/* ========================================
+   Menu Card
+   ======================================== */
+
+.menu-card {
+   /* ใช้ Flexbox */
+   display: flex;
+
+   /* ให้ข้อความเรียงบนลงล่าง */
+   flex-direction: column;
+
+   /* จัดกลางแนวนอน */
+   justify-content: center;
+
+   /* จัดกลางแนวตั้ง */
+   align-items: center;
+
+   /* ความสูงขั้นต่ำ */
+   min-height: 110px;
+
+   /* Padding */
+   padding: 16px;
+
+   /* พื้นหลังขาว */
+   background-color: white;
+
+   /* มุมโค้ง */
+   border-radius: 14px;
+
+   /* เงา */
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+   /* เอาเส้นใต้ Link ออก */
+   text-decoration: none;
+
+   /* สีข้อความ */
+   color: #1f3d2b;
+
+   /* ข้อความกึ่งหนา */
+   font-weight: 600;
+
+   /* รวม padding ในขนาด */
+   box-sizing: border-box;
+
+   /* Animation ตอน Hover */
+   transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+}
+
+
+/* ตอนชี้ Menu Card */
+.menu-card:hover {
+   /* ยก Card ขึ้นเล็กน้อย */
+   transform: translateY(-2px);
+
+   /* เพิ่มเงา */
+   box-shadow: 0 7px 16px rgba(0, 0, 0, 0.09);
+}
+
+
+/* ชื่อเมนู */
+.menu-title {
+   /* ขนาดข้อความ */
+   font-size: 16px;
+
+   /* จัดข้อความตรงกลาง */
+   text-align: center;
+}
+
+
+/* ข้อความไม่มีข้อมูล */
+.no-data {
+   /* สีแดง */
+   color: #d32f2f;
+
+   /* ขนาดเล็ก */
+   font-size: 12px;
+
+   /* เว้นจากชื่อเมนู */
+   margin-top: 6px;
+
+   /* น้ำหนักปกติ */
+   font-weight: 400;
+
+   /* จัดกลาง */
+   text-align: center;
+}
+
+
+/* ========================================
+   ส่วนข่าว
+   ======================================== */
+
+.news-section {
+   /* เว้นจากเมนูด้านบน */
+   margin-top: 40px;
+
+   /* เว้นด้านล่าง */
+   margin-bottom: 30px;
+}
+
+
+/* ========================================
+   Grid ข่าว
+   ======================================== */
+
+.news-grid {
+   /* ใช้ Grid */
+   display: grid;
+
+   /* มือถือแสดงข่าวทีละใบ */
+   grid-template-columns: 1fr;
+
+   /* ระยะห่าง */
+   gap: 20px;
+}
+
+
+/* ========================================
+   News Card
+   ======================================== */
+
+.news-card {
+   /* พื้นหลังขาว */
+   background-color: white;
+
+   /* มุมโค้ง */
+   border-radius: 16px;
+
+   /* ซ่อนส่วนรูปที่เกินมุม */
+   overflow: hidden;
+
+   /* เงา */
+   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+
+   /* Animation */
+   transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+}
+
+
+/* ตอนชี้ Card ข่าว */
+.news-card:hover {
+   /* ยกขึ้น */
+   transform: translateY(-3px);
+
+   /* เพิ่มเงา */
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ========================================
+   รูปข่าว
+   ======================================== */
+
+.news-card img {
+   /* รูปกว้างเต็ม Card */
+   width: 100%;
+
+   /* กำหนดพื้นที่รูป */
+   height: 240px;
+
+   /* แสดงรูปครบ ไม่ Crop */
+   object-fit: contain;
+
+   /* พื้นหลังสีขาว */
+   background-color: white;
+
+   /* เอาช่องว่างใต้รูปออก */
+   display: block;
+}
+
+
+/* ========================================
+   เนื้อหาข่าว
+   ======================================== */
+
+.news-content {
+   /* พื้นที่ภายใน */
+   padding: 18px;
+}
+
+
+/* วันที่ข่าว */
+.news-date {
+   /* ขนาดเล็ก */
+   font-size: 13px;
+
+   /* สีเทา */
+   color: #7a817d;
+}
+
+
+/* ชื่อข่าว */
+.news-content h3 {
+   /* ระยะบนล่าง */
+   margin: 8px 0 6px;
+
+   /* ขนาดข้อความ */
+   font-size: 18px;
+
+   /* สีเขียวเข้ม */
+   color: #1f3d2b;
+}
+
+
+/* รายละเอียดข่าว */
+.news-content p {
+   /* เอา margin เริ่มต้นออก */
+   margin: 0;
+
+   /* ขนาดตัวอักษร */
+   font-size: 14px;
+
+   /* สีเทาเข้ม */
+   color: #606662;
+
+   /* ระยะบรรทัด */
+   line-height: 1.6;
+}
+
+
+/* ========================================
+   Mobile
+   หน้าจอไม่เกิน 480px
+   ======================================== */
+
+@media (max-width: 480px) {
+
+   .top-bar {
+      /* ลดพื้นที่ Header */
+      padding: 12px 14px;
+   }
+
+
+   .brand {
+      /* ลดช่องระหว่าง Logo กับชื่อ */
+      gap: 8px;
+   }
+
+
+   .brand img {
+      /* ลด Logo */
+      width: 40px;
+   }
+
+
+   .brand span {
+      /* ลดขนาดชื่อระบบ */
+      font-size: 13px;
+   }
+
+
+   .header-actions {
+      /* ลดช่องว่างปุ่ม */
+      gap: 7px;
+   }
+
+
+   .login-link {
+      /* ลดขนาดปุ่ม Login */
+      font-size: 12px;
+
+      padding: 6px 8px;
+   }
+
+
+   .menu-button {
+      /* ลดขนาด Hamburger */
+      font-size: 23px;
+
+      padding: 2px;
+   }
+
+
+   main {
+      /* ลด Padding หลัก */
+      padding: 16px;
+   }
+
+
+   .section-heading h1 {
+      /* ลดหัวข้อ */
+      font-size: 22px;
+   }
+
+
+   .section-heading h2 {
+      font-size: 20px;
+   }
+
+
+   .menu-card {
+      /* ลดความสูง Card */
+      min-height: 105px;
+
+      /* ลด Padding */
+      padding: 12px;
+   }
+
+
+   .menu-title {
+      font-size: 15px;
+   }
+
+
+   .no-data {
+      font-size: 11px;
+   }
+
+
+   .news-card img {
+      /* มือถือให้รูปสูงพออ่านรายละเอียด */
+      height: 230px;
+   }
+}
+
+
+/* ========================================
+   Tablet และ Desktop
+   ตั้งแต่ 768px ขึ้นไป
+   ======================================== */
+
+@media (min-width: 768px) {
+
+   .menu-grid {
+      /* 4 เมนูอยู่แถวเดียว */
+      grid-template-columns: repeat(4, 1fr);
+   }
+
+
+   .news-grid {
+      /* ข่าว 2 ใบต่อแถว */
+      grid-template-columns: repeat(2, 1fr);
+   }
+
+
+   .menu-card {
+      /* เพิ่มความสูงเล็กน้อย */
+      min-height: 125px;
+   }
+
+
+   .news-card img {
+      /* Tablet/Desktop
+           ให้พื้นที่รูปมากขึ้น */
+      height: 280px;
+   }
+}
